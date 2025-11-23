@@ -35,6 +35,7 @@ cd tp1
   - `auth.py` – autenticação e registo
   - `menus.py` – menus e handlers
   - `permissions.py` – roles e permissões
+  - `chats.py` – conversas e chats
 - `db/` – acesso à base de dados
   - `db_controller.py` – controller central DB
   - `init_db.py` – inicialização e seed DB
