@@ -87,13 +87,14 @@ cd tp1
 ## 4. Base de Dados
 
 - **Tipo:** SQLite
-- **ORM:** SQLAlchemy
+- **ORM:** `SQLAlchemy <https://docs.sqlalchemy.org/en/20/>`_
 - **Inicialização:** `init_db.py`
 - **Seed inicial:**
   - Utilizador `root`
   - Evento `Launch Party` com root como participante
 
 ---
+
 
 ## 5. Permissões e Roles
 
