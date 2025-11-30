@@ -119,13 +119,58 @@ cd tp1
   - Gestão de eventos
 
 ---
-
 ## 7. Parâmetros importantes
 
-- Arquivo `vars.json`:
-  - `DB_URL` → caminho da base de dados SQLite
-  - `ALL_PERMISSIONS` → lista de todas permissões possíveis
-  - `ROLES_JSON_FILE` → caminho para `permissions.json`
+O arquivo `vars.json` contém configurações essenciais da aplicação, incluindo a base de dados, permissões e mapeamento de funcionalidades.
+
+- `DB_URL` → string com o caminho da base de dados SQLite (ex.: `"sqlite:///db/app.db"`)
+
+- `ALL_PERMISSIONS` → lista de todas permissões possíveis no sistema, por exemplo:
+  
+  - `user.create` – criar utilizadores
+  - `user.view` – visualizar utilizadores
+  - `group.create` – criar grupos
+  - `group.view_all` – ver todos os grupos
+  - `group.manage_own` – gerir grupos próprios
+  - `group.view` – visualizar grupo
+  - `role.create` – criar roles
+  - `event.create` – criar eventos
+  - `event.view_all` – visualizar todos os eventos
+
+- `ROLES_JSON_FILE` → caminho para o arquivo JSON que define roles e permissões (`"./vars/dev/permissions.json"`)
+
+- `IMPLEMENTED_FEATURES` → mapeamento de funcionalidades implementadas para cada módulo:
+
+  - **Chats**
+    - `chat_selection_loop` → “My Chats”
+    - `handle_create_chat` → “Create Chat”
+  - **Events**
+    - `handle_create_event` → “Create Event”
+    - `handle_edit_event` → “Edit Event”
+    - `handle_view_my_events` → “View My Events”
+  - **Users**
+    - `handle_view_profile` → “View Profile”
+    - `handle_logout` → “Logout”
+    - `handle_register_user` → “Create User”
+    - `handle_view_all_users` → “View All Users”
+  - **Groups**
+    - `handle_create_group` → “Create Group”
+    - `handle_manage_my_groups` → “Manage My Groups”
+  - **Administrative**
+    - `handle_create_role` → “Create Role”
+    - `handle_view_all_groups` → “View All Groups”
+    - `handle_view_all_events` → “View All Events”
+
+- `PERMISSION_MAP` → mapeamento entre handlers e permissões necessárias:
+
+  - `handle_register_user` → `user.create`
+  - `handle_view_all_users` → `user.view`
+  - `handle_create_group` → `group.create`
+  - `handle_view_all_groups` → `group.view_all`
+  - `handle_view_group` → `group.view`
+  - `handle_create_role` → `role.create`
+  - `handle_create_event` → `event.create`
+  - `handle_view_all_events` → `event.view_all`
 
 ---
 
