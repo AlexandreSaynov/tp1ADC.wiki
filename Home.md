@@ -87,7 +87,7 @@ cd tp1
 ## 4. Base de Dados
 
 - **Tipo:** SQLite
-- **ORM:** `SQLAlchemy <https://docs.sqlalchemy.org/en/20/>`_
+- **ORM:** [SQLAlchemy](https://docs.sqlalchemy.org/en/20/)
 - **Inicialização:** `init_db.py`
 - **Seed inicial:**
   - Utilizador `root`
