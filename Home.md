@@ -54,6 +54,7 @@ cd tp1
 - `vars/dev/` – configuração
   - `permissions.json` – roles e permissões
   - `vars.json` – DB URL e parâmetros gerais
+- `docs/build/` – diretoria gerada pelo Sphinx com a documentação HTML
 - `main_app.py` – ponto de entrada principal
 - `README.md` – documentação inicial
 
