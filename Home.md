@@ -32,19 +32,31 @@ cd tp1
 ## 2. Estrutura de Pastas
 
 - `app/` – lógica da aplicação
-  - `auth.py` – autenticação e registo
-  - `menus.py` – menus e handlers
-  - `permissions.py` – roles e permissões
-  - `chats.py` – conversas e chats
+  - `auth.py` – autenticação e registo de utilizadores
+  - `menus.py` – menus dinâmicos e handlers
+  - `permissions.py` – gestão de roles e permissões
+  - `handlers/` – handlers específicos de ações
+    - `chats.py` – conversas e chats
+    - `check_user.py` – demonstração de informação sobre o utilizador
+    - `create_group.py` – criação de grupos
+    - `edit_users.py` – edição de utilizadores
+    - `events.py` – ações relativas a eventos
+    - `login.py` – tratamento de logins
+    - `register.py` – registo de novos utilizadores
+    - `roles.py` – criação de novas roles
+    - `view_group.py` – visualização de grupos
+    - `view_users.py` – visualização de utilizadores
+    - `_helper.py` – funções auxiliares para seleção de utilizadores
 - `db/` – acesso à base de dados
-  - `db_controller.py` – controller central DB
-  - `init_db.py` – inicialização e seed DB
+  - `db_controller.py` – controller central da DB
+  - `init_db.py` – inicialização e seed da DB
   - `schema.py` – modelos SQLAlchemy
 - `vars/dev/` – configuração
   - `permissions.json` – roles e permissões
   - `vars.json` – DB URL e parâmetros gerais
-- `main_app.py` – ponto de entrada
+- `main_app.py` – ponto de entrada principal
 - `README.md` – documentação inicial
+
 
 ---
 
