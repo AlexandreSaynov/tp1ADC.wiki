@@ -97,15 +97,27 @@ cd tp1
 
 ## 5. Permissões e Roles
 
-- Arquivo principal: `permissions.json`
-- Roles:
-  - `root`: todas as permissões administrativas
-    - `user.create`, `user.view`
-    - `group.create`, `group.view_all`, `group.manage_own`, `group.view`
-    - `role.create`
-    - `event.create`
-  - `user`: sem permissões administrativas
-- As permissões são verificadas pelo `PermissionManager`.
+O arquivo principal de definições de roles e permissões é `permissions.json`.  
+
+- **Roles definidas**:
+
+  - `root` – role administrativa completa, com todas as permissões:
+    - `user.create` – criar utilizadores
+    - `user.view` – visualizar utilizadores
+    - `group.create` – criar grupos
+    - `group.view_all` – visualizar todos os grupos
+    - `group.manage_own` – gerir grupos próprios
+    - `group.view` – visualizar grupos
+    - `role.create` – criar novas roles
+    - `event.create` – criar eventos
+
+  - `user` – role padrão sem permissões administrativas.
+
+- **Verificação de permissões**:
+
+  Todas as permissões são verificadas dinamicamente através do `PermissionManager` (ou equivalente no `permissions.py`).  
+  Cada ação do utilizador é associada a uma permissão específica, conforme definido no `PERMISSION_MAP` do `vars.json`.  
+  O sistema bloqueia ações quando a role do utilizador não contém a permissão necessária.
 
 ---
 
