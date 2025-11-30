@@ -1,4 +1,4 @@
-# TP1 Wiki – Sistema de Gestão de Utilizadores, Grupos e Eventos
+# TP1 Wiki – Macrohard Teams
 
 ## 0. Wiki
 
